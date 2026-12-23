@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">- Works/studies in: Systems Development Technician (3rd Year);<br>- I’m currently learning: html & css, Java, JavaScript and PHP;<br>- Languages I talk: English and Brazilian Portuguese;<br>- My motto: Verba Volant, Scripta Manent.</p>
+<p align="left">- Systems Development Technician;<br>- I’m currently learning: html & css, Java, JavaScript and PHP;<br>- Languages I talk: English and Brazilian Portuguese;<br>- My motto: Verba Volant, Scripta Manent.</p>
 
 ###
 
